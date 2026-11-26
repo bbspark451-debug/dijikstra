@@ -10,14 +10,14 @@ export function Footer() {
         <div className="md:col-span-2">
           <Link to="/" className="inline-flex items-center gap-2.5 font-display font-bold text-slate-900">
             <img 
-              src="/kk.png" 
-              alt="شعار منصة حماية المستهلك" 
+              src="/logo1.png" 
+              alt="شعار منصة المستهلك" 
               width={40} 
               height={40} 
               className="h-10 w-auto shrink-0" 
               loading="lazy"
             />
-            <span className="text-lg text-slate-950 font-extrabold">منصة حماية المستهلك</span>
+            <span className="text-lg text-slate-950 font-extrabold">منصة المستهلك</span>
           </Link>
           <p className="mt-4 max-w-md text-xs leading-6 text-slate-700 font-medium">
             منصة مستقلة تساعد المستهلكين في الإمارات على توثيق شكاواهم تجاه الشركات
@@ -56,8 +56,8 @@ export function Footer() {
 
       <div className="border-t border-slate-200 bg-slate-200/60">
         <div className="container-page flex flex-col items-center justify-between gap-3 py-4 text-xs font-medium text-slate-700 md:flex-row">
-          <p>© {currentYear} منصة حماية المستهلك. جميع الحقوق محفوظة.</p>
-          <p className="text-center md:text-right">منصة حماية المستهلك — ليست جهة حكومية ولا تمثل أي جهة رسمية في الإمارات.</p>
+          <p>© {currentYear} منصة المستهلك. جميع الحقوق محفوظة.</p>
+          <p className="text-center md:text-right">منصة المستهلك — ليست جهة حكومية ولا تمثل أي جهة رسمية في الإمارات.</p>
         </div>
       </div>
     </footer>

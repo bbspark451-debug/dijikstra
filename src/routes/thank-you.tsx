@@ -12,9 +12,9 @@ import { buildHead } from "@/components/site/seo";
 export const Route = createFileRoute("/thank-you")({
   head: () =>
     buildHead({
-      title: "تم استلام شكواك بنجاح | منصة حماية المستهلك",
+      title: "تم استلام شكواك بنجاح | منصة المستهلك",
       description:
-        "شكرًا لتقديم شكواك عبر منصة حماية المستهلك تم استلام الطلب وبدأت عملية المراجعة.",
+        "شكرًا لتقديم شكواك عبر منصة المستهلك تم استلام الطلب وبدأت عملية المراجعة.",
       path: "/thank-you",
     }),
   component: ThankYouPage,
@@ -67,7 +67,7 @@ function ThankYouPage() {
 
             <p className="mx-auto mt-5 max-w-xl text-base leading-8 text-muted-foreground md:text-lg">
               شكرًا لثقتك بـ{" "}
-              <span className="font-bold text-accent">منصة حماية المستهلك</span>
+              <span className="font-bold text-accent">منصة المستهلك</span>
               . تم استلام شكواك بنجاح، وبدأت عملية مراجعتها.
             </p>
           </div>

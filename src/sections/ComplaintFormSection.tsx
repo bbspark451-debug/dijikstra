@@ -18,8 +18,8 @@ export function ComplaintFormSection() {
         <div className="mx-auto max-w-2xl text-center">
           <div className="mx-auto inline-flex h-14 w-14 items-center justify-center rounded-2xl border border-neutral-200 bg-white p-2 shadow-xs">
             <img
-              src="/ss.png"
-              alt="شعار منصة حماية المستهلك"
+              src="/logo1.png"
+              alt="شعار منصة المستهلك"
               className="h-full w-full object-contain"
             />
           </div>
@@ -30,7 +30,7 @@ export function ComplaintFormSection() {
 
           <p className="mt-3 text-sm font-medium leading-relaxed text-neutral-600 sm:text-base">
             يرجى تعبئة النموذج بدقة. سيتم توثيق الشكوى ومعالجتها وفق الأنظمة
-            واللوائح الخاصة بحماية المستهلك.
+            واللوائح الخاصة بالمستهلك.
           </p>
 
           <ul className="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2">

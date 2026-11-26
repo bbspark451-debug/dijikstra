@@ -36,8 +36,8 @@ export function CtaSection({ onPrimaryClick }: CtaSectionProps) {
             {/* إطار اللوغو الأبيض ليبرز بوضوح فوق الخلفية السوداء */}
             <div className="inline-flex h-16 w-16 items-center justify-center rounded-2xl bg-white p-2.5 shadow-md">
               <img
-                src="/ss.png"
-                alt="شعار منصة حماية المستهلك"
+                src="/logo1.png"
+                alt="شعار منصة المستهلك"
                 className="h-full w-full object-contain"
               />
             </div>

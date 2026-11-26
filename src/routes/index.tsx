@@ -30,15 +30,15 @@ const CtaSection = lazy(() =>
 export const Route = createFileRoute("/")({
   head: () => {
     const baseHead = buildHead({
-      title: "منصة حماية المستهلك | تقديم وتوثيق شكاوى المستهلك ضد الشركات الخاصة",
+      title: "منصة المستهلك | تقديم وتوثيق شكاوى المستهلك ضد الشركات الخاصة",
       description:
-        "هل واجهت مشكلة تجارية؟ قدّم شكواك ورسالتك الآن عبر منصة حماية المستهلك لتوثيق ومتابعة شكاوى المستهلكين ضد المنشآت والشركات الخاصة في الإمارات بسهولة وشفافية.",
+        "هل واجهت مشكلة تجارية؟ قدّم شكواك ورسالتك الآن عبر منصة المستهلك لتوثيق ومتابعة شكاوى المستهلكين ضد المنشآت والشركات الخاصة في الإمارات بسهولة وشفافية.",
       path: "/",
       jsonLd: [
         {
           "@context": "https://schema.org",
           "@type": "WebSite",
-          name: "منصة حماية المستهلك",
+          name: "منصة المستهلك",
           alternateName: "المنصة الرقمية الموحدة لتوثيق الشكاوى التجارية بالإمارات",
           inLanguage: "ar",
           url: "https://uae-consumer.com/",
@@ -46,10 +46,10 @@ export const Route = createFileRoute("/")({
         {
           "@context": "https://schema.org",
           "@type": "Organization",
-          name: "منصة حماية المستهلك",
+          name: "منصة المستهلك",
           url: "https://uae-consumer.com/",
-          logo: "https://uae-consumer.com/logo.png",
-          image: "https://uae-consumer.com/logo.png",
+          logo: "https://uae-consumer.com/logo1.png",
+          image: "https://uae-consumer.com/logo1.png",
           address: {
             "@type": "PostalAddress",
             addressCountry: "AE",
@@ -70,7 +70,7 @@ export const Route = createFileRoute("/")({
           serviceType: "توثيق وتسوية شكاوى المستهلكين",
           provider: {
             "@type": "Organization",
-            name: "منصة حماية المستهلك الإمارات",
+            name: "منصة المستهلك الإمارات",
             url: "https://www.emirates-report.com",
           },
           areaServed: {
@@ -79,7 +79,7 @@ export const Route = createFileRoute("/")({
           },
           hasOfferCatalog: {
             "@type": "OfferCatalog",
-            name: "خدمات حماية المستهلك والحلول التجارية",
+            name: "خدمات المستهلك والحلول التجارية",
             itemListElement: [
               {
                 "@type": "Offer",

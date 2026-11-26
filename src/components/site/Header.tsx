@@ -79,8 +79,8 @@ export function Header() {
             >
               <div className="relative flex items-center justify-center rounded-xl bg-neutral-50 p-1.5 border border-neutral-200/70 transition-colors group-hover:border-neutral-300">
                 <img
-                  src="/kk.png"
-                  alt="شعار منصة حماية المستهلك"
+                  src="/logo1.png"
+                  alt="شعار منصة المستهلك"
                   className="h-8 md:h-9 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
                   // @ts-ignore
                   fetchpriority="high"
@@ -89,7 +89,7 @@ export function Header() {
 
               <div className="flex flex-col border-r border-neutral-200 pr-3">
                 <span className="text-sm md:text-base font-extrabold text-black tracking-tight leading-tight">
-                  منصة حماية المستهلك
+                  منصة المستهلك
                 </span>
                 <span className="text-[10px] md:text-[11px] text-neutral-500 font-medium mt-0.5 leading-none">
                   منصة رقمية لتوثيق الشكاوى

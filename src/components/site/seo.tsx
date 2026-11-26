@@ -7,7 +7,7 @@ import type { ReactNode } from "react";
 // بدون سلاش بالآخر
 export const SITE_URL = "https://uae-consumer.com";
 export const SITE_NAME = "اكتب هون اسم الموقع الحقيقي";
-const SITE_LOGO = `${SITE_URL}/logo.png`;
+const SITE_LOGO = `${SITE_URL}/logo1.png`;
 const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.jpg`; // 1200x630
 const LOCALE = "ar_AE";
 const LANG = "ar-AE";
