@@ -22,7 +22,7 @@ export const Route = createFileRoute("/privacy")({
   component: PrivacyPage,
 });
 
-const CONTACT_EMAIL = "emiratesright@gmail.com";
+const CONTACT_EMAIL = "uae-consumer@gmail.com";
 
 function PrivacyPage() {
   return (

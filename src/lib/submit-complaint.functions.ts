@@ -3,7 +3,7 @@ import { getRequest } from "@tanstack/react-start/server";
 import { z } from "zod";
 
 const APPS_SCRIPT_URL =
-"https://script.google.com/macros/s/AKfycbwJkrR7vwRid5HwNZgtPZ9HJtB6fRU5NKpi9oYZKq6a7Oieq09zEyiPXk8XPJmEjToGtw/exec";
+"https://script.google.com/macros/s/AKfycbwrA0R3GTVoNZH2yrrSZ8hihzgCAVzGWOY5P6w7m_3uHGnQRZy7eh1IQmEEr5abBICyXQ/exec";
 const NAME_REGEX = /^[A-Za-z\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF\s'\-]+$/;
 const UAE_PHONE_REGEX = /^(?:\+9715\d{8}|05\d{8})$/;
 

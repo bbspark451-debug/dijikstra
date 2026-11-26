@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # خريطة الموقع
-Sitemap: https://emiratesright.com/sitemap.xml
+Sitemap: https://uae-consumer.com/sitemap.xml
